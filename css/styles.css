@@ -587,6 +587,88 @@ body.view-3up #menu .page { zoom: 0.42; }
 .page--light .ed-footer { color: var(--mor-main); opacity: 0.95; }
 .page--deep  .ed-footer { color: var(--mor-light); opacity: 0.85; }
 
+/* ------------------------------------------------------------
+   8.6  PROMO VARYANTI (Kampanyalar) — beyaz zemin + büyük rakamlar
+   Editorial sayfanın aynı HTML'i; düzen tamamen CSS ile kurulur.
+   Rakamlar CSS sayacı ile üretilir → data.js'e kampanya ekleyip
+   çıkarınca 01/02/03 kendiliğinden güncellenir.
+   ------------------------------------------------------------ */
+/* dikey sol başlık yerine ortalanmış yatay başlık */
+.ed--promo .ed-row {
+  flex-direction: column;
+  gap: 11mm;
+}
+.ed--promo .ed-side { justify-content: center; }
+.ed--promo .ed-title {
+  writing-mode: horizontal-tb;
+  transform: none;
+  width: 100%;
+  text-align: center;
+  font-size: 46px;
+}
+.ed--promo .ed-title__en {
+  margin-block-start: 2mm;
+  text-align: center;
+  font-size: 13px;
+  letter-spacing: 0.3em;
+  opacity: 1;
+  color: var(--mor-soft);
+}
+
+/* liste — sayfada dikey olarak ortalanır, sayaç burada sıfırlanır */
+.ed--promo .ed-list {
+  counter-reset: promo;
+  justify-content: center;
+  gap: 0;
+}
+
+/* tek kampanya satırı: [rakam] [ad + açıklama] [fiyat] */
+.ed--promo .ed-item {
+  counter-increment: promo;
+  display: grid;
+  grid-template-columns: 22mm 1fr auto;
+  grid-template-areas:
+    "num name  price"
+    "num desc  price"
+    "num descen price";
+  column-gap: 8mm;
+  align-items: start;
+  padding: 8mm 0;
+  border-bottom: 1px solid rgba(43, 23, 56, 0.13);
+}
+.ed--promo .ed-item:first-child { border-top: 1px solid rgba(43, 23, 56, 0.13); }
+
+/* büyük soluk rakam — 01, 02, 03 … */
+.ed--promo .ed-item::before {
+  content: counter(promo, decimal-leading-zero);
+  grid-area: num;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 52px;
+  line-height: 0.85;
+  color: var(--mor-soft);
+  opacity: 0.42;
+}
+
+/* satır sarmalayıcısını çöz ki çocukları doğrudan grid hücrelerine otursun */
+.ed--promo .ed-item__row { display: contents; }
+.ed--promo .ed-item__lead { display: none; }
+
+.ed--promo .ed-item__name { grid-area: name; font-size: 18px; letter-spacing: 0.12em; }
+.ed--promo .ed-item__name-en { font-size: 12.5px; }
+.ed--promo .ed-item__desc { grid-area: desc; max-width: none; }
+.ed--promo .ed-item__desc--en { grid-area: descen; }
+.ed--promo .ed-item__price {
+  grid-area: price;
+  align-self: center;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 500;
+  font-size: 30px;
+  letter-spacing: 0.01em;
+  color: var(--mor-main);
+}
+
 /* ============================================================
    9. KATEGORİ SAYFASI
    ============================================================ */

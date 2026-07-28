@@ -14,6 +14,8 @@
     "Yemek": "Food",
     "İçecek": "Drinks",
     "Nargile": "Hookah",
+    // kampanyalar
+    "Kampanyalar": "Offers",
     // yemek kategorileri
     "Başlangıçlar": "Starters",
     "Hamburgerler & Wrapler & Taco": "Burgers, Wraps & Tacos",
@@ -21,7 +23,7 @@
     "Pizzalar": "Pizzas",
     "Salatalar": "Salads",
     "Ana Yemekler": "Main Courses",
-    "Tatlılar & Meyveler": "Desserts & Fruits",
+    "Çerez & Jelibon": "Nuts & Jelly Candy",
     // içecek kategorileri
     "Soft İçecekler": "Soft Drinks",
     "Kahveler & Sıcak İçecekler": "Coffees & Hot Drinks",
@@ -285,13 +287,15 @@
   function MenuEditorialPage(category) {
     // Menü detay sayfalarının tüm zeminleri beyaz; yalnızca separatorler mor.
     const pageClass = "page--light";
+    // variant:"promo" (Kampanyalar) — aynı beyaz zemin, numaralı düzen.
+    const promoClass = category.variant === "promo" ? " ed--promo" : "";
     const compact = category.compact ? " ed--compact" : "";
     const logoSrc = "assets/logo-mor.png";
     const items = category.items.map(EditorialItem).join("");
     const note = category.note ? `<div class="ed-footer">${category.note}</div>` : "";
 
     return el(`
-      <section class="page ${pageClass} ed${compact}">
+      <section class="page ${pageClass} ed${compact}${promoClass}">
         <img class="ed-watermark" src="${logoSrc}" alt="" aria-hidden="true" />
         <img class="ed-logo" src="${logoSrc}" alt="${D.brand.name}" />
         <div class="ed-row">
@@ -324,6 +328,9 @@
       MenuCover(),
       MenuIntroPage(),
 
+      /* ---------------- KAMPANYALAR ---------------- */
+      MenuEditorialPage(cat("Kampanyalar")),
+
       /* ---------------- YEMEK ---------------- */
       MenuSeparatorPage("Yemek"),
       MenuEditorialPage(cat("Başlangıçlar")),
@@ -332,7 +339,7 @@
       MenuEditorialPage(cat("Pizzalar")),
       MenuEditorialPage(cat("Salatalar")),
       MenuEditorialPage(cat("Ana Yemekler")),
-      MenuEditorialPage(cat("Tatlılar & Meyveler")),
+      MenuEditorialPage(cat("Çerez & Jelibon")),
 
       /* ---------------- İÇECEK ---------------- */
       MenuSeparatorPage("İçecek"),
