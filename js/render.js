@@ -23,7 +23,7 @@
     "Pizzalar": "Pizzas",
     "Salatalar": "Salads",
     "Ana Yemekler": "Main Courses",
-    "Çerez & Jelibon": "Nuts & Jelly Candy",
+    "Meyveler & Çerezler": "Fruits & Nuts",
     // içecek kategorileri
     "Soft İçecekler": "Soft Drinks",
     "Kahveler & Sıcak İçecekler": "Coffees & Hot Drinks",
@@ -339,7 +339,7 @@
       MenuEditorialPage(cat("Pizzalar")),
       MenuEditorialPage(cat("Salatalar")),
       MenuEditorialPage(cat("Ana Yemekler")),
-      MenuEditorialPage(cat("Çerez & Jelibon")),
+      MenuEditorialPage(cat("Meyveler & Çerezler")),
 
       /* ---------------- İÇECEK ---------------- */
       MenuSeparatorPage("İçecek"),

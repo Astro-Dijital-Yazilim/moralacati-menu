@@ -460,10 +460,24 @@ window.MENU_DATA = {
     },
 
     {
-      title: "Çerez & Jelibon",
+      title: "Meyveler & Çerezler",
       theme: "light",
       note: "FOOD · DRINK · COCKTAIL · HOOKAH",
       items: [
+        {
+          name: "Meyve Tabağı",
+          nameEn: "Fruit Plate",
+          description: "Mevsim meyveleri.",
+          descEn: "Seasonal fruits.",
+          price: "₺650",
+        },
+        {
+          name: "Mor Special Meyve Tabağı",
+          nameEn: "Mor Special Fruit Plate",
+          description: "Tropikal ve mevsim meyveleri.",
+          descEn: "Tropical and seasonal fruits.",
+          price: "₺1.000",
+        },
         { name: "Çerezler", lang: "tr", nameEn: "Nuts", price: "₺300" },
         { name: "Jelibon", lang: "tr", nameEn: "Jelly Candy", price: "₺200" },
       ],
