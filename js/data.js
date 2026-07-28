@@ -628,7 +628,7 @@ window.MENU_DATA = {
       items: [
         { name: "Absolut Votka", nameEn: "Absolut Vodka", price: "₺1.000" },
         { name: "Chivas Regal 12 Years Whisky", price: "₺1.000" },
-        { name: "Chivas Regal 12 Years Whisky Double", price: "₺1.700" },
+        { name: "Chivas Regal 12 Years Whisky Double", price: "₺1.500" },
         { name: "Chivas Regal 18 Years Whisky", price: "₺1.250" },
         { name: "Chivas Regal 18 Years Whisky Double", price: "₺1.750" },
         { name: "Jameson Whiskey", price: "₺1.000" },
