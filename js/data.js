@@ -97,6 +97,79 @@ window.MENU_DATA = {
     },
 
     {
+      title: "Menü Fırsatları",
+      theme: "light",
+      compact: true,
+      note: "FOOD · DRINK · COCKTAIL · HOOKAH",
+      items: [
+        {
+          name: "Nargile + 2 Kokteyl",
+          lang: "tr",
+          nameEn: "Hookah + 2 Cocktails",
+          description: "Bir nargile ve iki kokteyl.",
+          descEn: "One hookah and two cocktails.",
+          price: "₺2.500",
+        },
+        {
+          name: "2 Bira + Patates Kızartması",
+          lang: "tr",
+          nameEn: "2 Beers + French Fries",
+          description: "İki bira ve patates kızartması.",
+          descEn: "Two beers and french fries.",
+          price: "₺1.200",
+        },
+        {
+          name: "2 Bira + Sosis Tabağı",
+          lang: "tr",
+          nameEn: "2 Beers + Sausage Platter",
+          description: "İki bira ve sosis tabağı.",
+          descEn: "Two beers and a sausage platter.",
+          price: "₺1.500",
+        },
+        {
+          name: "2 Bira + Çıtır Tavuk",
+          lang: "tr",
+          nameEn: "2 Beers + Crispy Chicken",
+          description: "İki bira ve çıtır tavuk.",
+          descEn: "Two beers and crispy chicken.",
+          price: "₺1.500",
+        },
+        {
+          name: "Yerli Bira Kovası + Patates",
+          lang: "tr",
+          nameEn: "Domestic Beer Bucket + French Fries",
+          description: "6 adet Efes ve patates kızartması.",
+          descEn: "6 Efes beers and french fries.",
+          price: "₺2.500",
+        },
+        {
+          name: "Yerli Bira Kovası + Çıtır Tavuk",
+          lang: "tr",
+          nameEn: "Domestic Beer Bucket + Crispy Chicken",
+          description: "6 adet Efes ve çıtır tavuk.",
+          descEn: "6 Efes beers and crispy chicken.",
+          price: "₺2.750",
+        },
+        {
+          name: "2 Kadeh Şarap + Pizza",
+          lang: "tr",
+          nameEn: "2 Glasses of Wine + Pizza",
+          description: "İki kadeh şarap ve pizza.",
+          descEn: "Two glasses of wine and a pizza.",
+          price: "₺2.000",
+        },
+        {
+          name: "2 Kadeh Şarap + Makarna",
+          lang: "tr",
+          nameEn: "2 Glasses of Wine + Pasta",
+          description: "İki kadeh şarap ve makarna.",
+          descEn: "Two glasses of wine and pasta.",
+          price: "₺1.650",
+        },
+      ],
+    },
+
+    {
       title: "Başlangıçlar",
       theme: "light",
       note: "FOOD · DRINK · COCKTAIL · HOOKAH",
@@ -124,16 +197,6 @@ window.MENU_DATA = {
           description: "Çıtır tavuk dilimleri, patates, parmesan, chili sos.",
           descEn: "Crispy chicken strips, fries, parmesan, chili sauce.",
           price: "₺680",
-        },
-        {
-          name: "Şarküteri ve Peynir Tabağı",
-          lang: "tr",
-          nameEn: "Charcuterie & Cheese Platter",
-          description:
-            "Ezine, İzmir tulum ve beyaz peynir, dana füme, salam, kuru kayısı, ceviz, kuru üzüm.",
-          descEn:
-            "Ezine, İzmir tulum and white cheese, smoked beef, salami, dried apricot, walnut, raisin.",
-          price: "₺1.450",
         },
       ],
     },
@@ -179,10 +242,26 @@ window.MENU_DATA = {
     },
 
     {
-      title: "Makarnalar",
+      title: "Pizzalar & Makarnalar",
       theme: "light",
       note: "FOOD · DRINK · COCKTAIL · HOOKAH",
       items: [
+        { subheading: "Pizzalar" },
+        {
+          name: "Margherita",
+          nameEn: "Margherita",
+          description: "Domates sos, mozzarella, taze fesleğen, zeytinyağı.",
+          descEn: "Tomato sauce, mozzarella, fresh basil, olive oil.",
+          price: "₺800",
+        },
+        {
+          name: "Mor Special",
+          nameEn: "Mor Special",
+          description: "Mozzarella, sucuk, salam, mantar, kapya biber, mısır, zeytin.",
+          descEn: "Mozzarella, sujuk, salami, mushroom, red pepper, corn, olives.",
+          price: "₺1.100",
+        },
+        { subheading: "Makarnalar" },
         {
           name: "Fettuccine Alfredo",
           nameEn: "Fettuccine Alfredo",
@@ -192,98 +271,11 @@ window.MENU_DATA = {
           price: "₺700",
         },
         {
-          name: "Penne Arrabiata",
-          nameEn: "Penne Arrabiata",
-          description: "Penne makarna, domates sos, acı sos, beyaz peynir.",
-          descEn: "Penne pasta, tomato sauce, spicy sauce, white cheese.",
-          price: "₺650",
-        },
-        {
-          name: "Penne Napoliten",
-          nameEn: "Penne Napolitan",
-          description: "Napoliten sos, penne makarna, parmesan peynir.",
-          descEn: "Napolitan sauce, penne pasta, parmesan cheese.",
-          price: "₺650",
-        },
-        {
-          name: "Körili Penne",
-          lang: "tr",
-          nameEn: "Curry Penne",
-          description: "Köri sos, mantar, tavuk dilimleri, krema, parmesan.",
-          descEn: "Curry sauce, mushroom, chicken strips, cream, parmesan.",
-          price: "₺700",
-        },
-        {
           name: "Pesto Penne",
           nameEn: "Pesto Penne",
           description: "Penne makarna, fesleğenli pesto sos, çeri domates, parmesan.",
           descEn: "Penne pasta, basil pesto sauce, cherry tomato, parmesan.",
           price: "₺650",
-        },
-        {
-          name: "Karidesli Penne",
-          lang: "tr",
-          nameEn: "Shrimp Penne",
-          description: "Karides, penne, sarımsak, kapya biber, krema.",
-          descEn: "Shrimp, penne, garlic, red pepper, cream.",
-          price: "₺750",
-        },
-      ],
-    },
-
-    {
-      title: "Pizzalar",
-      theme: "light",
-      note: "FOOD · DRINK · COCKTAIL · HOOKAH",
-      items: [
-        {
-          name: "Margherita",
-          nameEn: "Margherita",
-          description: "Domates sos, mozzarella, taze fesleğen, zeytinyağı.",
-          descEn: "Tomato sauce, mozzarella, fresh basil, olive oil.",
-          price: "₺800",
-        },
-        {
-          name: "Dört Peynirli",
-          lang: "tr",
-          nameEn: "Four Cheese",
-          description: "Mozzarella, cheddar, parmesan, rokfor, domates sos.",
-          descEn: "Mozzarella, cheddar, parmesan, blue cheese, tomato sauce.",
-          price: "₺800",
-        },
-        {
-          name: "Füme Kaburga",
-          nameEn: "Smoked Ribs",
-          description:
-            "Füme dana kaburga, mozzarella, barbekü sos, mor soğan, kapya biber.",
-          descEn:
-            "Smoked beef ribs, mozzarella, barbecue sauce, red onion, red pepper.",
-          price: "₺1.000",
-        },
-        {
-          name: "Tavuklu",
-          nameEn: "Chicken",
-          description:
-            "Izgara tavuk, mozzarella, mantar, mısır, kapya biber, domates sos.",
-          descEn:
-            "Grilled chicken, mozzarella, mushroom, corn, red pepper, tomato sauce.",
-          price: "₺850",
-        },
-        {
-          name: "Vejetaryen",
-          nameEn: "Vegetarian",
-          description:
-            "Mozzarella, mantar, kapya biber, mısır, zeytin, domates, soğan.",
-          descEn:
-            "Mozzarella, mushroom, red pepper, corn, olives, tomato, onion.",
-          price: "₺800",
-        },
-        {
-          name: "Mor Special",
-          nameEn: "Mor Special",
-          description: "Mozzarella, sucuk, salam, mantar, kapya biber, mısır, zeytin.",
-          descEn: "Mozzarella, sujuk, salami, mushroom, red pepper, corn, olives.",
-          price: "₺1.100",
         },
       ],
     },

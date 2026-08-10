@@ -16,11 +16,13 @@
     "Nargile": "Hookah",
     // kampanyalar
     "Kampanyalar": "Offers",
+    "Menü Fırsatları": "Menu Deals",
     // yemek kategorileri
     "Başlangıçlar": "Starters",
     "Hamburgerler & Wrapler & Taco": "Burgers, Wraps & Tacos",
     "Makarnalar": "Pasta",
     "Pizzalar": "Pizzas",
+    "Pizzalar & Makarnalar": "Pizzas & Pasta",
     "Salatalar": "Salads",
     "Ana Yemekler": "Main Courses",
     "Meyveler & Çerezler": "Fruits & Nuts",
@@ -55,6 +57,8 @@
     "Beyaz": "White",
     "Blush": "Blush",
     "Aperitifler": "Aperitifs",
+    "Pizzalar": "Pizzas",
+    "Makarnalar": "Pasta",
   };
   const subEnFor = (t) => SUB_EN[t] || "";
 
@@ -328,17 +332,13 @@
       MenuCover(),
       MenuIntroPage(),
 
-      /* ---------------- KAMPANYALAR ---------------- */
-      MenuEditorialPage(cat("Kampanyalar")),
+      /* ---------------- MENÜ FIRSATLARI ---------------- */
+      MenuEditorialPage(cat("Menü Fırsatları")),
 
       /* ---------------- YEMEK ---------------- */
       MenuSeparatorPage("Yemek"),
       MenuEditorialPage(cat("Başlangıçlar")),
-      MenuEditorialPage(cat("Hamburgerler & Wrapler & Taco")),
-      MenuEditorialPage(cat("Makarnalar")),
-      MenuEditorialPage(cat("Pizzalar")),
-      MenuEditorialPage(cat("Salatalar")),
-      MenuEditorialPage(cat("Ana Yemekler")),
+      MenuEditorialPage(cat("Pizzalar & Makarnalar")),
       MenuEditorialPage(cat("Meyveler & Çerezler")),
 
       /* ---------------- İÇECEK ---------------- */
