@@ -124,7 +124,7 @@ window.MENU_DATA = {
           nameEn: "2 Beers + Sausage Platter",
           description: "İki bira ve sosis tabağı.",
           descEn: "Two beers and a sausage platter.",
-          price: "₺1.500",
+          price: "₺1.300",
         },
         {
           name: "2 Bira + Çıtır Tavuk",
